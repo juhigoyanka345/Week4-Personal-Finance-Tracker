@@ -1,0 +1,20 @@
+{
+    "last_updated": "2026-05-19T17:13:02.852989",
+    "expenses": [
+        {
+            "expense_id": "68f705ff",
+            "amount": 4560.0,
+            "category": "Food",
+            "description": "zomato/swiggy",
+            "date": "2026-05-19"
+        },
+        {
+            "expense_id": "a6557250",
+            "amount": 45000.0,
+            "category": "Transport",
+            "description": "petrol bills",
+            "date": "2026-04-18"
+        }
+    ],
+    "budgets": {}
+}
